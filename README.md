@@ -3,8 +3,10 @@
 Drop-in Valheim mod menu. You put one file (`version.dll`) next to `valheim.exe` and you're done. It doesn't need BepInEx; if you already use BepInEx for other mods, leave that alone.
 
 - **Version:** 3.0.6
-- **Game:** Valheim 1.0.7+ (checked through 1.0.20)
+- **Game:** Valheim 1.0.7+ (latest compatibility check on 1.0.32)
 - **Open menu:** F8 (rebindable in Settings)
+
+**Valheim 1.0.32 compatibility:** Valheaven 3.0.6 passed 387 offline checks against Steam build 27032906. The standalone DLL loaded 166 game hooks on DirectX 11 and Vulkan in startup tests. In-world features and multiplayer were outside the test scope. [Valheim hotfix notes](https://steamcommunity.com/games/892970/announcements/detail/694278903563291154)
 
 ## Unofficial Disclaimer
 This is an unofficial modification for the game Valheim. It is not approved, authorized, 
